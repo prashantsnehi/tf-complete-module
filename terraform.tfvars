@@ -1,0 +1,8 @@
+region           = "ap-south-1"
+vpc_cidr         = "10.0.0.0/16"
+subnet_cidr      = "10.0.1.0/24"
+ami              = "ami-0f58b397bc5c1f2e8"
+instance_type    = "t2.micro"
+key_name         = "my-key"
+public_key_path  = "~/.ssh/id_ed25519.pub"
+my_ip            = "YOUR_IP/32"
